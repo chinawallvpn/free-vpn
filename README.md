@@ -38,7 +38,7 @@
 
 </blockquote>
 
-注意：以上六款都是真正的免费VPN软件，设备兼容性不错，隐私保护也还可以，操作简单，而且可以永久免费使用。但需要再次提醒大家的是，这些免费VPN仅适合在海外使用，在中国大陆基本无法正常翻墙，而且在流量、速度、节点等方面存在不少限制，部分免费VPN在使用过程中还会弹出广告。
+**注意**：以上六款都是真正的免费VPN软件，设备兼容性不错，隐私保护也还可以，操作简单，而且可以永久免费使用。但需要再次提醒大家的是，**这些免费VPN仅适合在海外使用，在中国大陆基本无法正常翻墙**，而且在流量、速度、节点等方面存在不少限制，部分免费VPN在使用过程中还会弹出广告。
 
 ## 免费VPN是怎么赢利的？
 
@@ -92,7 +92,7 @@
 
 **第二步：体验付费VPN的各项功能**。购买成功后，你就可以在退款保证期内正常使用付费VPN提供的高速服务器节点和各项功能，而且不用担心流量不够用。不管你是想在Netflix上看4K超清电影、刷YouTube视频，还是需要日常办公、查阅海外资料，都可以好好体验一下这些付费VPN的翻墙稳定性和连接速度。
 
-**第三步：在退款保证期结束前申请全额退款**。这是整个流程中最关键的一步。如果你不打算继续使用，请务必在退款保证期结束前（比如购买后的第28天或第29天），登录VPN官网并联系在线客服。你只需要用英文向客服说明自己想要申请全额退款即可。这些国际知名VPN大厂都比较看重自己的信誉，只要你符合官方的退款条件，客服就会帮你办理退款手续，并将你之前支付的费用原路退回。具体到账时间取决于你使用的付款方式。
+**第三步：退款期结束前申请退款**。这是整个流程中最关键的一步。如果你不打算继续使用，请务必在退款保证期结束前（比如购买后的第28天或第29天），登录VPN官网并联系在线客服。你只需要用英文向客服说明自己想要申请全额退款即可。这些国际知名VPN大厂都比较看重自己的信誉，只要你符合官方的退款条件，客服就会帮你办理退款手续，并将你之前支付的费用原路退回。具体到账时间取决于你使用的付款方式。
 
 **第四步：继续免费试用付费VPN**。当第一次退款流程彻底走完后，如果你还想继续免费体验付费VPN，可以在符合官方退款条件的前提下，再次购买套餐，然后重复上面的试用和退款步骤。需要注意的是，有些VPN品牌对退款次数有限制，即使更换新的邮箱重新注册账号，也不一定能再次获得退款。
 
@@ -114,27 +114,37 @@ OK，只要合理利用VPN服务商提供的退款保证政策，你就可以在
 
 #### 第一步：打开闪连VPN官网，下载适合自己设备的APP客户端。
 
-![免费试用闪连VPN第一步：打开闪连VPN官网，下载适合自己设备的APP客户端](https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-2.png)
+<div align="center">
+<img src="https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-2.png" alt="免费试用闪连VPN第一步：打开闪连VPN官网，下载适合自己设备的APP客户端">
+</div>
 
 #### 第二步：安装并打开APP客户端，然后点击APP中的“注册”按钮。
 
-![免费试用闪连VPN第二步：安装并打开APP客户端，然后点击APP中的“注册”按钮](https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-3.png)
+<div align="center">
+<img src="https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-3.png" alt="免费试用闪连VPN第二步：安装并打开APP客户端，然后点击APP中的“注册”按钮">
+</div>
 
 #### 第三步：设置好“密码”，并正确填写邀请码“91463184”，然后点击“注册”按钮。
 
 注意：闪连VPN会自动为你分配一个“数字账号”（这个账号一定要保存好），你只需要自己设置一个密码就行了，邮箱填不填都可以。但邀请码一定要正确填写，否则就无法获得3天免费试用资格。
 
-![免费试用闪连VPN第三步：设置好“密码”，并正确填写邀请码“91463184”，然后点击“注册”按钮](https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-4.png)
+<div align="center">
+<img src="https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-4.png" alt="免费试用闪连VPN第三步：设置好“密码”，并正确填写邀请码“91463184”，然后点击“注册”按钮">
+</div>
 
 #### 第四步：使用你的数字账号和密码登录APP客户端，然后点击“开启”按钮，就可以开始翻墙了。
 
-![免费试用闪连VPN第四步：使用你的数字账号和密码登录APP客户端，然后点击“开启”按钮，就可以开始翻墙了](https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-5.png)
+<div align="center">
+<img src="https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-5.png" alt="免费试用闪连VPN第四步：使用你的数字账号和密码登录APP客户端，然后点击“开启”按钮，就可以开始翻墙了">
+</div>
 
 OK，完成以上四个步骤之后，你就可以翻墙访问Google、Facebook、YouTube、Netflix、ChatGPT等海外热门网站了。你一共可以免费使用3GB流量，有效期为3天。除了流量和使用时间有限制之外，免费试用期间，你可以正常使用闪连VPN的各项功能和服务。如果在使用过程中遇到任何问题，也可以直接联系24小时在线客服帮忙解决。
 
 最后再给大家提个醒，如果你免费试用后觉得闪连VPN还不错，想长期使用，也可以购买它的付费套餐。目前闪连VPN一共提供周付、月付、季付和年付四种套餐，其中年付套餐最划算，平均每天仅需1.18元。如果你想购买付费套餐，只需点击APP客户端中的“升级”按钮，选择适合自己的套餐，然后使用支付宝或微信完成付款，就可以继续使用闪连VPN了。
 
-![在APP中点击“升级”按钮购买闪连VPN付费套餐](https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-6.png)
+<div align="center">
+<img src="https://raw.githubusercontent.com/chinawallvpn/free-vpn/refs/heads/main/image/%E5%85%8D%E8%B4%B9VPN-%E9%97%AA%E8%BF%9EVPN-6.png" alt="在APP中点击“升级”按钮购买闪连VPN付费套餐">
+</div>
 
 <p align="center"><a href="https://en.wallvpn.com/light-xtreme-vpn">访问闪连VPN官网</a></p>
 
@@ -179,6 +189,8 @@ Surfshark是近几年在VPN圈内发展比较快的一款VPN软件，它最大�
 针对中国大陆的网络环境，Surfshark提供了NoBorders（无边界）模式和Camouflage（伪装）模式。其中，NoBorders模式可以在检测到网络封锁时，自动筛选出适合当前网络环境的服务器节点，而Camouflage模式则可以通过流量混淆技术，降低VPN流量被GFW防火长城识别和封锁的概率。目前，Surfshark在全球100个国家部署了超过4500台服务器，即使在国内网络封锁比较严格的特殊时期，部分节点出现连接问题，你也可以尝试切换其他节点，继续刷YouTube视频、看Netflix电影或者查阅海外资料。
 
 在隐私保护和日常使用体验方面，Surfshark也做得比较不错。它采用AES-256等高强度加密算法，执行严格的无日志政策，并在APP客户端中加入了CleanWeb功能，可以拦截不少烦人的广告、追踪器和恶意网站。在30天免费试用期间，无论你是遇到了节点连接问题，还是想在试用结束前申请全额退款，都可以随时联系官网的24小时在线客服。如果你试用后觉得不满意，或者不打算继续使用，只需在30天退款保证期结束前联系客服申请退款，只要符合官方退款条件，之前支付的费用就会原路退回你的账户。
+
+****
 
 ## 2026年真正纯免费VPN推荐（100%免费）
 
